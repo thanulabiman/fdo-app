@@ -3,6 +3,7 @@ import { Input } from "@/components/ui/input";
 import { Text } from "@/components/ui/text";
 import { View } from "@/components/ui/view";
 import { useColor } from "@/hooks/useColor";
+import { Image } from "expo-image";
 import { useRouter } from "expo-router";
 import { Eye, EyeOff, Lock, LogIn, Mail } from "lucide-react-native";
 import { useState } from "react";
@@ -19,6 +20,14 @@ export default function HomeScreen() {
       <View
         style={{ height: 400, justifyContent: "center", alignItems: "center",}}
       >
+        <Image source={require("@/assets/images/stockflow_cube.jpeg")}
+        style={{
+          width:100,
+          height:100,
+          borderRadius:35,
+          gap:30,
+          marginTop:100,
+        }} />
         <Text
           style={{
             fontSize: 55,
@@ -29,7 +38,7 @@ export default function HomeScreen() {
           <Text
             style={{
               fontSize: 60,
-              color: "#0735de",
+              color: "#8f2de2",
               fontWeight: 600,
             }}
           >

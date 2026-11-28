@@ -1,18 +1,11 @@
-import { View, Text } from "react-native";
+import DistributionsMain from "@/components/Screens/Distributions/DistributionsMain";
+import { Text } from "@/components/ui/text";
+import { View } from "@/components/ui/view";
 import React from "react";
 
 const Distributions = () => {
   return (
-    <View>
-      <Text
-        style={{
-          color: "white",
-          fontSize: 25,
-        }}
-      >
-        Distributions
-      </Text>
-    </View>
+    <DistributionsMain />
   );
 };
 

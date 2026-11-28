@@ -1,6 +1,6 @@
 import { DarkTheme, DefaultTheme, Stack, usePathname } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
-import { useColorScheme } from "react-native";
+import { Platform, useColorScheme } from "react-native";
 
 import { useEffect, useMemo } from "react";
 import { StackScreen } from "expo-router/build/layouts/stack-utils/StackScreen.js";
@@ -43,6 +43,8 @@ export default function TabLayout() {
     return null;
   }
 
+  const isIOS = Platform.OS == "ios"
+
   return (
     <ThemeProvider>
       <Stack>
@@ -62,7 +64,7 @@ export default function TabLayout() {
           }}
         >
           <Stack.Toolbar placement="right">
-            <Stack.Toolbar.Menu icon={"ellipsis"}>
+            <Stack.Toolbar.Menu icon={isIOS? "ellipsis" : require("@/assets/images/more.png")}>
               <Stack.Toolbar.MenuAction
                 icon={"sun.min"}
                 onPress={() => {
@@ -90,6 +92,17 @@ export default function TabLayout() {
           name="PastRequests"
           options={{
             headerTitle: "Past Requests",
+            headerStyle: {
+              backgroundColor: "#1c1c1e",
+            },
+            headerBackButtonDisplayMode: "minimal",
+          }}
+        />
+
+        <Stack.Screen
+          name="RequestDetails"
+          options={{
+            headerTitle: "Request Details",
             headerStyle: {
               backgroundColor: "#1c1c1e",
             },

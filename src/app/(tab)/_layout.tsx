@@ -4,7 +4,7 @@ import { NativeTabs } from "expo-router/build/native-tabs/NativeTabs.js";
 
 const _layout = () => {
   return (
-    <NativeTabs>
+    <NativeTabs tintColor={"#8f2de2"}>
       <NativeTabs.Trigger name="StockRequest">
         <NativeTabs.Trigger.Icon sf={"list.clipboard"} md={"assignment"} />
         <NativeTabs.Trigger.Label>Stock Requests</NativeTabs.Trigger.Label>

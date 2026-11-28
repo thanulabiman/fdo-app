@@ -160,7 +160,7 @@ const darkColors = {
   indigo: '#5E5CE6',
 
   // Semantic states
-  success: '#0735de',
+  success: '#8f2de2',
   successForeground: '#ffffff',
   warning: '#d97706',
   warningForeground: '#ffffff',
